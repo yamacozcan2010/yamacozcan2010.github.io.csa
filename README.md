@@ -26,6 +26,7 @@ This is my AP CSA Website filled with my projects class notes and anything I did
 | While and For loop Test| [Code](https://codehs.com/sandbox/id/while-tester-code-v65DQ9) |
 | Lazy Susan Coding Project| [Code](https://codehs.com/sandbox/id/lazy-susan-project-3Tkv8d) |
 | Project: Weather Station | [Code](https://codehs.com/sandbox/id/weather-station-7B8pae) |
+| UML + CAR Programming Project | [Code](https://codehs.com/sandbox/id/bike-WDgDUJ) |
 
 ---
 
